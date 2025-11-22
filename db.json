@@ -126,20 +126,6 @@
     "rating": 3,
     "message": "Good content for absolute beginners. Some lessons were fast but overall it helped me understand variables, loops, and functions clearly."
   },
-  {
-    "id": 19,
-    "name": "Jishnu R",
-    "course": "Web Designing",
-    "rating": 4,
-    "message": "HTML, CSS, and Bootstrap were taught very well. Enjoyed building landing pages and responsive layouts. Great for starters."
-  },
-  {
-    "id": 20,
-    "name": "Alina Shereef",
-    "course": "React + Node",
-    "rating": 5,
-    "message": "Highly practical course. The trainer focused on clarity and consistency. I understand full-stack flow much better now, especially APIs."
-  }
 ]
 
 }
